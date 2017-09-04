@@ -62,6 +62,17 @@ Download the EPC source code using the next command
 
 `$git clone https://gitlab.eurecom.fr/oai/openair-cn.git`
 
+After that run the next line commands:
+
+`cd openair-cn`
+`git checkout develop `
+`git pull`
+`cd SCRIPTS`
+`./build_mme -i #(Need to run only once to install missing packages)`
+`./build_hss -i #(Need to run only once to install missing packages)`
+`./build_spgw -i #(Need to run only once to install missing packages)`
+
+
 ***
 
 ### step 3
