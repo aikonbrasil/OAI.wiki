@@ -19,21 +19,29 @@ After performed previous commands, reset the pc and choose "Advanced options for
 Second, a fully qualified domain name (FQDN) needs to be set for the EPC (MME_GW) [1], before we use
 the automated script to build eNB, EPC and HSS all at once. An example is as follows. Assume the
 hostname is "nano". You may check it in /etc/hostname.
+
 `$ cat /etc/hostname`
+
 `nano`
 
 Then fill the FQDN in /etc/hosts as follows:
-`$ cat /etc/hosts
-127.0.0.1    localhost
-127.0.1.1    nano.openair4G.eur   nano
-127.0.1.1    hss.openair4G.eur    hss
 
-nano@nano:$ hostname
-nano
+`$ cat /etc/hosts`
 
-nano@nano:$ hostname -f
-nano.openair4G.eur
-`
+127.0.0.1    localhost` 
+
+`127.0.1.1    nano.openair4G.eur   nano`
+
+`127.0.1.1    hss.openair4G.eur    hss`
+
+`nano@nano:$ hostname`
+
+`nano`
+
+`nano@nano:$ hostname -f`
+
+`nano.openair4G.eur`
+
 * Install Dependencies for MME, HSS and SPGW:
 
 Download the EPC source code using the next command
