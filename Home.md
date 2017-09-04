@@ -64,12 +64,18 @@ Download the EPC source code using the next command
 
 After that run the next line commands:
 
-`cd openair-cn`
+`cd openair-cn` 
+
 `git checkout develop `
+
 `git pull`
+
 `cd SCRIPTS`
+
 `./build_mme -i #(Need to run only once to install missing packages)`
+
 `./build_hss -i #(Need to run only once to install missing packages)`
+
 `./build_spgw -i #(Need to run only once to install missing packages)`
 
 
