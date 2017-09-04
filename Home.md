@@ -17,6 +17,8 @@ After performed previous commands, reset the pc and choose "Advanced options for
 
 * [Optional] disable Hyper-threading, P-state, C-state and CPU frequency scaling [In Bios and OS configuration]
 
+***
+
 ### step_1
 
 * Specify FQDN for EPC (Step 2 in [OAI_ref](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew)).
@@ -32,7 +34,7 @@ Then fill the FQDN in /etc/hosts as follows:
 
 `$ cat /etc/hosts`
 
-127.0.0.1    localhost` 
+`127.0.0.1    localhost` 
 
 `127.0.1.1    nano.openair4G.eur   nano`
 
@@ -49,6 +51,8 @@ Then fill the FQDN in /etc/hosts as follows:
 "nano.openair4G.eur" is a sample FQDN, where "nano" is your hostname, and "openair4G.eur" is your realm. You can replace "openair4G.eur" with other combination.
 
 **If you change the hostname or /etc/hosts, you might need to reboot the computer for hostname settings to take effect!!!**
+
+***
 
 ### step 2
 
