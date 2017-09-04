@@ -72,11 +72,11 @@ After that run the next line commands:
 
 `cd SCRIPTS`
 
-`./build_mme -i _#(Need to run only once to install missing packages)_`
+`./build_mme -i `_#(Need to run only once to install missing packages)_
 
-`./build_hss -i _#(Need to run only once to install missing packages)_`
+`./build_hss -i `_#(Need to run only once to install missing packages)_
 
-`./build_spgw -i _#(Need to run only once to install missing packages)_`
+`./build_spgw -i `_#(Need to run only once to install missing packages)_
 
 
 ***
