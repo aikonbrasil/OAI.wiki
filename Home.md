@@ -100,15 +100,17 @@ Copy the EPC config files in /usr/local/etc/oai. Take attention to your openair-
 
 `sudo cp ~/openair-cn/ETC/hss_fd.conf /usr/local/etc/oai/freeDiameter`
 
-In MME configuration file (/usr/local/etc/oai/mme.conf):
+Configure the next files considering examples described in [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew) in section 1.2.1.2 
 
-In SPGW configuration file (/usr/local/etc/oai/spgw.conf):
+* MME configuration file (/usr/local/etc/oai/mme.conf):
 
-In HSS freediameter configuration file (/usr/local/etc/oai/freeDiameter/hss_fd.conf):
+* SPGW configuration file (/usr/local/etc/oai/spgw.conf):
 
-In MME freediameter configuration file (/usr/local/etc/oai/freeDiameter/mme_fd.conf):
+* HSS freediameter configuration file (/usr/local/etc/oai/freeDiameter/hss_fd.conf):
 
-In HSS configuration file (/usr/local/etc/oai/hss.conf):
+* MME freediameter configuration file (/usr/local/etc/oai/freeDiameter/mme_fd.conf):
+
+* HSS configuration file (/usr/local/etc/oai/hss.conf):
 
 
 * Configuration of MME, HSS and SPGW
