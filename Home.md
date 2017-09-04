@@ -132,4 +132,4 @@ run from .../openair-cn/scripts the next scripts for MME, HSS and SPGW, respecti
 `./run_spgw`
 
 
-
+## eNodeB (LTE-RAN):
