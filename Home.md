@@ -119,6 +119,17 @@ Configure the next files considering examples described in [OAI_REF](https://git
 
 ### Step 4
 
-* Installation/running of MME, HSS and SPGW
+UE Configuration and User Registration on HSS Database using as a reference section 2 from [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew). In this section, take care  setting information in: http://localhost/phpmyadmin/
+
+### Step 5
+
+run from .../openair-cn/scripts the next scripts for MME, HSS and SPGW, respectively 
+
+`./run_mme`
+
+`./run_hss`
+
+`./run_spgw`
+
 
 
