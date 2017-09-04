@@ -20,8 +20,8 @@ After performed previous commands, reset the pc and choose "Advanced options for
 ### step_1
 
 * Specify FQDN for EPC (Step 2 in [OAI_ref](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew)).
-A fully qualified domain name (FQDN) needs to be set for the EPC (MME_GW) [1], before we use
-the automated script to build eNB, EPC and HSS all at once. An example is as follows. Assume the
+A fully qualified domain name (FQDN) needs to be set for the EPC (MME_GW), before we use
+the automated script to build EPC and HSS all at once. An example is as follows. Assume the
 hostname is "nano". You may check it in /etc/hostname.
 
 `$ cat /etc/hostname`
@@ -45,6 +45,12 @@ Then fill the FQDN in /etc/hosts as follows:
 `nano@nano:$ hostname -f`
 
 `nano.openair4G.eur`
+
+"nano.openair4G.eur" is a sample FQDN, where "nano" is your hostname, and "openair4G.eur" is your realm. You can replace "openair4G.eur" with other combination.
+
+**If you change the hostname or /etc/hosts, you might need to reboot the computer for hostname settings to take effect!!!**
+
+### step 2
 
 * Install Dependencies for MME, HSS and SPGW:
 
