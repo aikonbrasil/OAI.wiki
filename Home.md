@@ -14,10 +14,15 @@ Welcome to the OAI wiki!
 
 After performed previous commands, reset the pc and choose "Advanced options for Ubuntu" to boot from OAI custom kernel.
 
+* [Optional] disable Hyper-threading, P-state, C-state and CPU frequency scaling [In Bios and OS configuration]
+* Install Dependencies for MME, HSS and SPGW:
 
+Download the EPC source code using the next command
 
-* Install Dependencies for MME, HSS and SPGW
+`$git clone https://gitlab.eurecom.fr/oai/openair-cn.git`
+
 * Installation of MME, HSS and SPGW
+
 * Configuration of MME, HSS and SPGW
 
 
