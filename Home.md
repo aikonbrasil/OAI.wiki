@@ -78,6 +78,7 @@ After that run the next line commands:
 
 `./build_spgw -i `_#(Need to run only once to install missing packages)_
 
+Detailed information could be found in step 4 of [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew)
 
 ***
 
