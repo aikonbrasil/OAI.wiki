@@ -4,7 +4,8 @@ Welcome to the OAI wiki!
 
 ## Core Network:
 
-* Installing new Linux kernel (one that was optimized for OAI): in this case we are going to install the next kernel using the next terminal commands(Extracted from [Here](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/OpenAirKernelMainSetup)):
+### step_0 
+Installing new Linux kernel (one that was optimized for OAI): in this case we are going to install the next kernel using the next terminal commands(Extracted from [Here](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/OpenAirKernelMainSetup)):
     
 `$git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git`
 
@@ -12,6 +13,7 @@ Welcome to the OAI wiki!
 
 `$sudo dpkg -i linux-headers-4.7.7-oaiepc_4.7.7-oaiepc-10.00.Custom_amd64.deb linux-image-4.7.7-oaiepc_4.7.7-oaiepc-10.00.Custom_amd64.deb`
 
+### step_1
 After performed previous commands, reset the pc and choose "Advanced options for Ubuntu" to boot from OAI custom kernel.
 
 * [Optional] disable Hyper-threading, P-state, C-state and CPU frequency scaling [In Bios and OS configuration]
