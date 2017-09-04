@@ -84,7 +84,7 @@ Detailed information could be found in step 4 of [OAI_REF](https://gitlab.eureco
 
 ### step 3
 
-Copy the EPC config files in /usr/local/etc/oai. Take attention to your openair-cn path.
+Copy the EPC config files in /usr/local/etc/oai. Pay attention to your openair-cn path.
 
 `sudo mkdir -p /usr/local/etc/oai/freeDiameter`
 
