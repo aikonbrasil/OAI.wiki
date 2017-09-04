@@ -83,6 +83,34 @@ Detailed information could be found in step 4 of [OAI_REF](https://gitlab.eureco
 ***
 
 ### step 3
+
+Copy the EPC config files in /usr/local/etc/oai. Take attention to your openair-cn path.
+
+`sudo mkdir -p /usr/local/etc/oai/freeDiameter`
+
+`sudo cp ~/openair-cn/ETC/mme.conf /usr/local/etc/oai`
+
+`sudo cp ~/openair-cn/ETC/hss.conf /usr/local/etc/oai`
+
+`sudo cp ~/openair-cn/ETC/spgw.conf /usr/local/etc/oai`
+
+`sudo cp ~/openair-cn/ETC/acl.conf /usr/local/etc/oai/freeDiameter`
+
+`sudo cp ~/openair-cn/ETC/mme_fd.conf /usr/local/etc/oai/freeDiameter`
+
+`sudo cp ~/openair-cn/ETC/hss_fd.conf /usr/local/etc/oai/freeDiameter`
+
+In MME configuration file (/usr/local/etc/oai/mme.conf):
+
+In SPGW configuration file (/usr/local/etc/oai/spgw.conf):
+
+In HSS freediameter configuration file (/usr/local/etc/oai/freeDiameter/hss_fd.conf):
+
+In MME freediameter configuration file (/usr/local/etc/oai/freeDiameter/mme_fd.conf):
+
+In HSS configuration file (/usr/local/etc/oai/hss.conf):
+
+
 * Configuration of MME, HSS and SPGW
 
 ***
