@@ -13,12 +13,14 @@ Installing new Linux kernel (one that was optimized for OAI): in this case we ar
 
 `$sudo dpkg -i linux-headers-4.7.7-oaiepc_4.7.7-oaiepc-10.00.Custom_amd64.deb linux-image-4.7.7-oaiepc_4.7.7-oaiepc-10.00.Custom_amd64.deb`
 
-### step_1
 After performed previous commands, reset the pc and choose "Advanced options for Ubuntu" to boot from OAI custom kernel.
 
 * [Optional] disable Hyper-threading, P-state, C-state and CPU frequency scaling [In Bios and OS configuration]
-* Specify FQDN for EPC (Step 2 in [OAI_ref](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew))
-Second, a fully qualified domain name (FQDN) needs to be set for the EPC (MME_GW) [1], before we use
+
+### step_1
+
+* Specify FQDN for EPC (Step 2 in [OAI_ref](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew)).
+A fully qualified domain name (FQDN) needs to be set for the EPC (MME_GW) [1], before we use
 the automated script to build eNB, EPC and HSS all at once. An example is as follows. Assume the
 hostname is "nano". You may check it in /etc/hostname.
 
