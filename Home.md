@@ -66,7 +66,7 @@ After that run the next line commands:
 
 `cd openair-cn` 
 
-`git checkout develop `
+`git checkout develop ` (Here you can choose the branch of your preference. It is suggested to use the 'develop' branch with Ubuntu 16.04)
 
 `git pull`
 
