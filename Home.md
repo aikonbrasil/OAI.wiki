@@ -62,9 +62,12 @@ Download the EPC source code using the next command
 
 `$git clone https://gitlab.eurecom.fr/oai/openair-cn.git`
 
+***
+
 ### step 3
 * Configuration of MME, HSS and SPGW
 
+***
 
 ### Step 4
 
