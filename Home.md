@@ -4,7 +4,7 @@ Welcome to the OAI wiki!
 
 ## Core Network:
 
-### step_0 
+### step 0 
 Installing new Linux kernel (one that was optimized for OAI): in this case we are going to install the next kernel using the next terminal commands(Extracted from [Here](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/OpenAirKernelMainSetup)):
     
 `$git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git`
@@ -19,7 +19,7 @@ After performed previous commands, reset the pc and choose "Advanced options for
 
 ***
 
-### step_1
+### Step 1
 
 * Specify FQDN for EPC (Step 2 in [OAI_ref](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew)).
 A fully qualified domain name (FQDN) needs to be set for the EPC (MME_GW), before we use
@@ -54,16 +54,20 @@ Then fill the FQDN in /etc/hosts as follows:
 
 ***
 
-### step 2
+### Step 2
 
-* Install Dependencies for MME, HSS and SPGW:
+* Installing Dependencies for MME, HSS and SPGW:
 
 Download the EPC source code using the next command
 
 `$git clone https://gitlab.eurecom.fr/oai/openair-cn.git`
 
-* Installation of MME, HSS and SPGW
-
+### step 3
 * Configuration of MME, HSS and SPGW
+
+
+### Step 4
+
+* Installation/running of MME, HSS and SPGW
 
 
