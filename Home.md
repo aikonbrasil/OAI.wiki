@@ -16,7 +16,7 @@ Inside grub configuration file, insert the next text: `GRUB_CMDLINE_LINUX_DEFAUL
 
 Run the next command to update grub configuration
 ```shell
-update-grub
+sudo update-grub
 ```
     
 `$git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git`
