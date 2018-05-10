@@ -11,6 +11,7 @@ Edit the grub configuration file, it could be done using the following command:
 ```shell
 sudo vim /etc/default/grub
 ```
+Inside grub configuration file, insert the next text: `GRUB_CMDLINE_LINUX_DEFAULT="quiet intel_pstate=disable processor.max_cstate=1 intel_idle.max_cstate=0 idle=poll" ` 
     
 `$git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git`
 
