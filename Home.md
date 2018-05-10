@@ -22,7 +22,7 @@ sudo update-grub
  ```shell
 sudo vim /etc/modprobe.d/blacklist.conf
 ```
-append `blacklist intel_powerclamp` text to the end of the file.
+append `blacklist intel_powerclamp` text to the end of the file (blacklist.conf).
     
 `$git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git`
 
