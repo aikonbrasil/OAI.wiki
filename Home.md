@@ -15,7 +15,7 @@ sudo vim /etc/default/grub
 ![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/0_grub_configuration.png "grub configuration")
 
 * Run the next command to update grub configuration
-```shell
+  ```shell
 sudo update-grub
 ```
     
