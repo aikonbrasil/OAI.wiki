@@ -7,8 +7,9 @@ Welcome to the OAI wiki!
 ### step 0 
 Installing new Linux kernel (one that was optimized for OAI): in this case we are going to install the next kernel using the next terminal commands(Extracted from [Here](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/OpenAirKernelMainSetup#ubuntu-16042-ltslinux-kernel-version-48-use-ubuntu-1604-for-develop-branch)):
 
+Edit the grub configuration file, it could be done using the following command:
 ```shell
-sudo apt-get install vim
+sudo vim /etc/default/grub
 ```
     
 `$git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git`
