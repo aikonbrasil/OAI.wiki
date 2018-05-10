@@ -18,6 +18,11 @@ sudo vim /etc/default/grub
 ```shell
 sudo update-grub
 ```
+* Open the file `blacklist.conf` using the next command
+ ```shell
+sudo vim /etc/modprobe.d/blacklist.conf
+```
+append `blacklist intel_powerclamp` text to the end of the file.
     
 `$git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git`
 
