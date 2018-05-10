@@ -5,7 +5,11 @@ Welcome to the OAI wiki!
 ## Core Network:
 
 ### step 0 
-Installing new Linux kernel (one that was optimized for OAI): in this case we are going to install the next kernel using the next terminal commands(Extracted from [Here](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/OpenAirKernelMainSetup)):
+Installing new Linux kernel (one that was optimized for OAI): in this case we are going to install the next kernel using the next terminal commands(Extracted from [Here](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/OpenAirKernelMainSetup#ubuntu-16042-ltslinux-kernel-version-48-use-ubuntu-1604-for-develop-branch)):
+
+```shell
+sudo apt-get install vim
+```
     
 `$git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git`
 
