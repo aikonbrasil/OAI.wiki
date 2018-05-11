@@ -75,7 +75,7 @@ hostname is "nano". You may check it in /etc/hostname.
 
 `nano`
 
-Then fill the FQDN in /etc/hosts as follows:
+Then fill the FQDN in `/etc/hosts` as follows:
 
 `$ cat /etc/hosts`
 
