@@ -31,6 +31,8 @@ append `blacklist intel_powerclamp` text to the end of the file (blacklist.conf)
 sudo apt-get install i7z
 sudo i7z
 ```
+![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/2_Max_Performance_CPU.png "CPU High performance")
+
 
 #### Disable CPU Frequency scaling
 * Install cpufrequtils using the next command in Linux:
