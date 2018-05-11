@@ -102,6 +102,7 @@ Do not proceed further if the output of hostname looks something else!!! You can
 ***
 
 ### Step 2
+* Check out the Trunk. First, we will download source codes from the link below as an example. See [GetSources](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/GetSources). It is assumed that you have following directory: `openair-cn` which is the location of openair-cn git repository.
 
 * Installing Dependencies for MME, HSS and SPGW:
 
