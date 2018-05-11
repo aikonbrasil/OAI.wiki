@@ -24,7 +24,7 @@ sudo update-grub
 sudo vim /etc/modprobe.d/blacklist.conf
 ```
 append `blacklist intel_powerclamp` text to the end of the file (blacklist.conf).
-![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/1_blacklist_config.png "grub configuration")
+![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/1_blacklist_config.png "Blacklist Configuration")
 * Reboot the operative system and perform some changes in the BIOS: disable hyperthreading, CPU frequency control, C-States, P-States and any other power management as well.
 * Install i7z utility to check the cpu
  ```shell
