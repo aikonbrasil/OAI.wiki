@@ -93,8 +93,10 @@ Then fill the FQDN in `/etc/hosts` as follows:
 
 `nano.openair4G.eur`
 
-"nano.openair4G.eur" is a sample FQDN, where "nano" is your hostname, and "openair4G.eur" is your realm. You can replace "openair4G.eur" with other combination.
+Do not proceed further if the output of hostname looks something else!!! You can use any other hostname other than nano but you must make sure realm/hostname are set correctly before you proceed further
 
+"nano.openair4G.eur" is a sample FQDN, where "nano" is your hostname, and "openair4G.eur" is your realm. You can replace "openair4G.eur" with other combination.
+Some Markdown text with <span style="color:blue">some *blue* text</span>.
 **If you change the hostname or /etc/hosts, you might need to reboot the computer for hostname settings to take effect!!!**
 
 ***
