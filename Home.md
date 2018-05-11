@@ -97,10 +97,6 @@ Do not proceed further if the output of hostname looks something else!!! You can
 
 "nano.openair4G.eur" is a sample FQDN, where "nano" is your hostname, and "openair4G.eur" is your realm. You can replace "openair4G.eur" with other combination.
 
-Some Markdown text with <span style="color:blue">some *blue* text</span>.
-
-<span style="color:blue">some *This is Blue italic.* text</span>
-
 **If you change the hostname or /etc/hosts, you might need to reboot the computer for hostname settings to take effect!!!**
 
 ***
