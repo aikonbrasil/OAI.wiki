@@ -7,11 +7,12 @@ Welcome to the OAI wiki!
 ### step 0 
 Installing new Linux kernel (one that was optimized for OAI): in this case we are going to install the next kernel using the next terminal commands(Extracted from [Here](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/OpenAirKernelMainSetup#ubuntu-16042-ltslinux-kernel-version-48-use-ubuntu-1604-for-develop-branch)):
 
-* Edit the grub configuration file, it could be done using the following command:
+* Power Management
+** Edit the grub configuration file, it could be done using the following command:
 ```shell
 sudo vim /etc/default/grub
 ```
-* Inside grub configuration file, insert the next text: `GRUB_CMDLINE_LINUX_DEFAULT="quiet intel_pstate=disable processor.max_cstate=1 intel_idle.max_cstate=0 idle=poll"`
+*  Inside grub configuration file, insert the next text: `GRUB_CMDLINE_LINUX_DEFAULT="quiet intel_pstate=disable processor.max_cstate=1 intel_idle.max_cstate=0 idle=poll"`
 ![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/0_grub_configuration.png "grub configuration")
 
 * Run the next command to update grub configuration 
