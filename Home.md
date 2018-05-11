@@ -55,13 +55,11 @@ cpufreq-info
 ```
 ### Installing 4.7.x kernel from pre-compiled debian package   
 * Follow the next commands:
-
-`$git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git`
-
-`$cd linux-4.7.x`
-
-`$sudo dpkg -i linux-headers-4.7.7-oaiepc_4.7.7-oaiepc-10.00.Custom_amd64.deb linux-image-4.7.7-oaiepc_4.7.7-oaiepc-10.00.Custom_amd64.deb`
-
+```shell
+git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git
+cd linux-4.7.x
+sudo dpkg -i linux-headers-4.7.7-oaiepc_4.7.7-oaiepc-10.00.Custom_amd64.deb linux-image-4.7.7-oaiepc_4.7.7-oaiepc-10.00.Custom_amd64.deb
+```
 After performed previous commands, reset the pc and choose "Advanced options for Ubuntu" to boot from OAI custom kernel.
 
 * [Optional] disable Hyper-threading, P-state, C-state and CPU frequency scaling [In Bios and OS configuration]
