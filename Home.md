@@ -120,15 +120,9 @@ cd scripts
 ./build_hss -i
 ./build_spgw -i
 ```
+_#(Need to run only once every command to install missing packages)_
 
-
-`./build_mme -i `_#(Need to run only once to install missing packages)_
-
-`./build_hss -i `_#(Need to run only once to install missing packages)_
-
-`./build_spgw -i `_#(Need to run only once to install missing packages)_
-
-Detailed information could be found in step 4 of [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew)
+Detailed information of this step could be found in step 4 of [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew)
 
 ***
 
