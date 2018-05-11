@@ -55,6 +55,7 @@ cpufreq-info
 ```
 ### Installing 4.7.x kernel from pre-compiled debian package   
 * Follow the next commands:
+
 `$git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git`
 
 `$cd linux-4.7.x`
