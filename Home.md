@@ -102,23 +102,25 @@ Do not proceed further if the output of hostname looks something else!!! You can
 ***
 
 ### Step 2
-* Check out the Trunk. First, we will download source codes from the link below as an example. See [GetSources](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/GetSources). It is assumed that you have following directory: `openair-cn` which is the location of openair-cn git repository.
+* Check out the Trunk. First, we will download source codes from the link below as an example. See [GetSources](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/GetSources). It is assumed that you have following directory: `openair-cn` which is the location of openair-cn git repository. To checkout run the following command:
 
-* Installing Dependencies for MME, HSS and SPGW:
+```shell
+git clone https://gitlab.eurecom.fr/oai/openair-cn.git
+```
+* Enter to the directory `openair-cn` and run the next shell commands
+```shell
+cd openair-cn
+git checkout develop 
+git pull
+```
+* The next step is to install Dependencies for MME, HSS and SPGW:
+```shell
+cd scripts
+./build_mme -i
+./build_hss -i
+./build_spgw -i
+```
 
-Download the EPC source code using the next command
-
-`$git clone https://gitlab.eurecom.fr/oai/openair-cn.git`
-
-After that run the next line commands:
-
-`cd openair-cn` 
-
-`git checkout develop ` (Here you can choose the branch of your preference. It is suggested to use the 'develop' branch with Ubuntu 16.04)
-
-`git pull`
-
-`cd SCRIPTS`
 
 `./build_mme -i `_#(Need to run only once to install missing packages)_
 
