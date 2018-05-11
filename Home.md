@@ -33,6 +33,24 @@ sudo i7z
 ```
 
 #### Disable CPU Frequency scaling
+* Install cpufrequtils using the next command in Linux:
+```shell
+sudo apt-get install cpufrequtils
+```
+* Then edit the following file (if it doesn't exist, create it) using the next command:
+```shell
+sudo vim /etc/default/cpufrequtils
+```
+* add the following line to it:`GOVERNOR="performance"`, finally Save and Exit.
+* Now you need to disable ondemand daemon, otherwise after you reboot the settings will be overwriten. For this purpose you should run the next command:
+```shell
+sudo update-rc.d ondemand disable
+sudo /etc/init.d/cpufrequtils restart
+```
+* You can check your settings with following command. It will show a block of information for every core your processor has. Just check if all of then are in perfomance mode, and at the maximum speed of your processor.
+```shell
+cpufreq-info
+```
     
 `$git clone https://gitlab.eurecom.fr/oai/linux-4.7.x.git`
 
