@@ -132,7 +132,7 @@ Detailed information of this step could be found in step 4 of [OAI_REF](https://
 
 `sudo mkdir -p /usr/local/etc/oai/freeDiameter`
 
-*Pay attention to your openair-cn path.
+* Pay attention to your openair-cn path.
 
 `sudo cp openair-cn/etc/mme.conf /usr/local/etc/oai`
 
