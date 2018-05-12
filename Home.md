@@ -297,10 +297,47 @@ UE Configuration in HSS
 user: root
 password: linux #The same password provided on the installation
 ```
-* Open the database called `oai_db` and insert the next apn information:
+
+* Open the database called `oai_db`
+![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/3_oai_db.png "oai_db DataBase")
+
+* Open the table called `apn` and add the next apn information (you should insert your custom info)
 ```shell
 apn-name: oai.ipv4
 pdn-type: IPv4
 ```
+![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/4_table_APN.png "apn Table information")
+
+* Open the table called `mmeidentity` and add your custom information
+```shell
+mmehost: nano.openair4G.eur
+mmerealm:openair4G.eur
+UE-Reachability: 0
+```
+![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/5_MMEidentity_table.png "mmeidentity Table information")
+
+* Open the table called `pgw` and add network interface IP that is used to INTERNET connectivity.
+![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/6_pgw_table.png "pgw Table")
+
+* Open the table called `pdn` and add related information of UE and APN.
+```shell
+apn: oai.ipv4
+pdn_type: IPv4
+pgw_id: 3
+users_imsi: XXXXXXXXX #Add your custom imsi information
+```
+![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/7_pdn_table.png "pdn Table")
+
+* Add user information to table called `users`
+```shell
+imsi: XXXXXXXXXXXXX # Add your custom imsi information
+msisdn: YYYYYYYYXXX # Add your custom msisdn information
+imei: PPPPPPPPPPPP # Your IMEI custom information
+mmeidentity_idmmeidentity: 3  # based on your MME configuration ID
+key: HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH  # based on your own custom information
+oPc: PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP  # based on your own custom information
+```
+![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/8_users_table.png "pdn Table")
+Sometimes some issues were related in OPc information. Check OAI official information for this cases.
 
 ## eNodeB (LTE-RAN):
