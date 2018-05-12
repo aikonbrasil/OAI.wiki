@@ -254,19 +254,53 @@ MYSQL_user   = "root";
 MYSQL_pass   = "linux"; #Put here the root password of mysql database that was provided during installation
 OPERATOR_key = "1006020f0a478bf6b699f15c062e42b3"; # OP key for oai_db.sql, Must match to that of UE Sim card, OP_Key
 ```
-* Other configurations. 
+* Note that PGW_IPV4_ADDRESS_FOR_SGI is the address used by EPC to access the (external) Internet.
 
-UE Configuration and User Registration on HSS Database using as a reference section 2 from [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew). In this section, take care  setting information in: http://localhost/phpmyadmin/
+### Step 5 (Running EPC)
+For detail information of this step, check OAI official [info](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew#131-running-enb-epc-and-hss-assuming-enb-epc-hss-are-on-different-machines)
 
-### Step 5
+* Install certificates
+```shell
+cd ~/openair-cn/SCRIPTS
+./check_hss_s6a_certificate /usr/local/etc/oai/freeDiameter/ hss.openair4G.eur
+./check_mme_s6a_certificate /usr/local/etc/oai/freeDiameter/ nano.openair4G.eur
+```
+* Compile & Run HSS (ALWAYS RUN HSS FIRST):
+```shell
+cd ~/openair-cn
+cd SCRIPTS
+./build_hss -c
+./run_hss -i ~/openair-cn/SRC/OAI_HSS/db/oai_db.sql #Run only once to install database
+./run_hss  #Run this for all subsequent runs
+```
+* Compile & Run MME:
+```shell
+cd ~/openair-cn/SCRIPTS
+./build_mme -c
+./run_mme
+```
+* Compile & Run SP-GW:
+```shell
+cd ~/openair-cn
+cd SCRIPTS
+./build_spgw -c
+./run_spgw
+```
+After EPC is connected to HSS (you should see both enter STATE_OPEN from the terminal).
 
-run from .../openair-cn/scripts the next scripts for MME, HSS and SPGW, respectively 
-
-`./run_mme`
-
-`./run_hss`
-
-`./run_spgw`
-
+### Step 6:
+UE Configuration in HSS
+* UE Configuration and User Registration on HSS Database using as a reference section 2 from [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew#2-ue-configuration-and-user-registration-on-hss-database). In this section, insert setting information in: http://localhost/phpmyadmin/
+*Use Login and Password defined during phpmyadmin installation
+´´´shell
+#as for example
+user: root
+password: linux #The same password provided on the installation
+```
+* Open the database called `oai_db` and insert the next apn information:
+```shell
+apn-name: oai.ipv4
+pdn-type: IPv4
+```
 
 ## eNodeB (LTE-RAN):
