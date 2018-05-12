@@ -167,6 +167,8 @@ Configure the next files considering examples described in [OAI_REF](https://git
 
 UE Configuration and User Registration on HSS Database using as a reference section 2 from [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew). In this section, take care  setting information in: http://localhost/phpmyadmin/
 
+It is important to remember that We are assuming that the interface with which they are connected together is ethernet (eth0)
+
 *  In MME configuration file `/usr/local/etc/oai/mme.conf`: perform the following changes:
 ```shell
 REALM = "openair4G.eur";
@@ -205,7 +207,68 @@ S-GW :
 };
 
 ```
+* In SPGW configuration file `/usr/local/etc/oai/spgw.conf`, perform the following changes:
+```shell
+S-GW :
+{
+    NETWORK_INTERFACES : 
+    {
+        # S-GW binded interface for S11 communication (GTPV2-C), if none selected the ITTI message interface is used
+        SGW_INTERFACE_NAME_FOR_S11              = "lo";                        # YOUR NETWORK CONFIG HERE
+        SGW_IPV4_ADDRESS_FOR_S11                = "127.0.11.2/8";              # YOUR NETWORK CONFIG HERE
 
+        # S-GW binded interface for S1-U communication (GTPV1-U) can be ethernet interface, virtual ethernet interface, we don't advise wireless interfaces
+        SGW_INTERFACE_NAME_FOR_S1U_S12_S4_UP    = "eth0";                       # YOUR NETWORK CONFIG HERE, USE "lo" if S-GW run on eNB host
+        SGW_IPV4_ADDRESS_FOR_S1U_S12_S4_UP      = "192.168.12.62/24";           # YOUR NETWORK CONFIG HERE
+        SGW_IPV4_PORT_FOR_S1U_S12_S4_UP         = 2152;                         # PREFER NOT CHANGE UNLESS YOU KNOW WHAT YOU ARE DOING
+
+        # S-GW binded interface for S5 or S8 communication, not implemented, so leave it to none
+        SGW_INTERFACE_NAME_FOR_S5_S8_UP         = "none";                       # DO NOT CHANGE (NOT IMPLEMENTED YET)
+        SGW_IPV4_ADDRESS_FOR_S5_S8_UP           = "0.0.0.0/24";                 # DO NOT CHANGE (NOT IMPLEMENTED YET)
+    };
+...
+}
+
+
+P-GW =
+{
+    NETWORK_INTERFACES :
+    {
+        # P-GW binded interface for S5 or S8 communication, not implemented, so leave it to none
+        PGW_INTERFACE_NAME_FOR_S5_S8          = "none";                         # DO NOT CHANGE (NOT IMPLEMENTED YET)
+        PGW_IPV4_ADDRESS_FOR_S5_S8            = "0.0.0.0/24";                   # DO NOT CHANGE (NOT IMPLEMENTED YET)
+
+        # P-GW binded interface for SGI (egress/ingress internet traffic)
+        PGW_INTERFACE_NAME_FOR_SGI            = "eth0";                         # YOUR NETWORK CONFIG HERE
+        PGW_MASQUERADE_SGI                    = "yes";                          # YOUR NETWORK CONFIG HERE
+       UE_TCP_MSS_CLAMPING                   = "no";                           # STRING, {"yes", "no"}.
+
+    };
+...
+   # DNS address communicated to UEs
+    DEFAULT_DNS_IPV4_ADDRESS     = "192.168.106.12";                            # YOUR NETWORK CONFIG HERE
+    DEFAULT_DNS_SEC_IPV4_ADDRESS = "192.168.12.100";                            # YOUR NETWORK CONFIG HERE
+
+...
+}
+```
+* In HSS freediameter configuration file `/usr/local/etc/oai/freeDiameter/hss_fd.conf`, perform the following changes:
+```shell
+Identity = "hss.openair4G.eur";
+Realm = "openair4G.eur";
+```
+* In MME freediameter configuration file `/usr/local/etc/oai/freeDiameter/mme_fd.conf`, perform the following changes:
+```shell
+Identity = "nano.openair4G.eur";
+Realm = "openair4G.eur";
+ConnectPeer= "hss.openair4G.eur" { ConnectTo = "127.0.0.1"; No_SCTP ; No_IPv6; Prefer_TCP; No_TLS; port = 3868;  realm = "openair4G.eur";};
+```
+* In HSS configuration file `/usr/local/etc/oai/hss.conf`, perform the following changes:
+```shell
+MYSQL_user   = "root"; 
+MYSQL_pass   = "linux"; #Put here the root password of mysql database that was provided during installation
+OPERATOR_key = "1006020f0a478bf6b699f15c062e42b3"; # OP key for oai_db.sql, Must match to that of UE Sim card, OP_Key
+```
 ### Step 5
 
 run from .../openair-cn/scripts the next scripts for MME, HSS and SPGW, respectively 
