@@ -146,28 +146,13 @@ Detailed information of this step could be found in step 4 of [OAI_REF](https://
 
 `sudo cp openair-cn/etc/hss_fd.conf /usr/local/etc/oai/freeDiameter`
 
-Configure the next files considering examples described in [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew) in section 1.2.1.2 
-
-* MME configuration file (/usr/local/etc/oai/mme.conf):
-
-* SPGW configuration file (/usr/local/etc/oai/spgw.conf):
-
-* HSS freediameter configuration file (/usr/local/etc/oai/freeDiameter/hss_fd.conf):
-
-* MME freediameter configuration file (/usr/local/etc/oai/freeDiameter/mme_fd.conf):
-
-* HSS configuration file (/usr/local/etc/oai/hss.conf):
-
-
-* Configuration of MME, HSS and SPGW
-
 ***
 
 ### Step 4 (EPC Configuration)
 
-UE Configuration and User Registration on HSS Database using as a reference section 2 from [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew). In this section, take care  setting information in: http://localhost/phpmyadmin/
+Configure the next files considering examples described in [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew) in section 1.2.2.2 
 
-It is important to remember that We are assuming that the interface with which they are connected together is ethernet (eth0)
+It is important to remember that We are assuming that the Ethernet interface that is being considered is `eth0`, this interface name could be different in your setup.
 
 *  In MME configuration file `/usr/local/etc/oai/mme.conf`: perform the following changes:
 ```shell
@@ -269,6 +254,10 @@ MYSQL_user   = "root";
 MYSQL_pass   = "linux"; #Put here the root password of mysql database that was provided during installation
 OPERATOR_key = "1006020f0a478bf6b699f15c062e42b3"; # OP key for oai_db.sql, Must match to that of UE Sim card, OP_Key
 ```
+* Other configurations. 
+
+UE Configuration and User Registration on HSS Database using as a reference section 2 from [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew). In this section, take care  setting information in: http://localhost/phpmyadmin/
+
 ### Step 5
 
 run from .../openair-cn/scripts the next scripts for MME, HSS and SPGW, respectively 
