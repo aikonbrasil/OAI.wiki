@@ -128,21 +128,23 @@ Detailed information of this step could be found in step 4 of [OAI_REF](https://
 
 ### step 3
 
-Copy the EPC config files in /usr/local/etc/oai. Pay attention to your openair-cn path.
+* Copy the EPC config files in /usr/local/etc/oai. 
 
 `sudo mkdir -p /usr/local/etc/oai/freeDiameter`
 
-`sudo cp ~/openair-cn/ETC/mme.conf /usr/local/etc/oai`
+*Pay attention to your openair-cn path.
 
-`sudo cp ~/openair-cn/ETC/hss.conf /usr/local/etc/oai`
+`sudo cp openair-cn/etc/mme.conf /usr/local/etc/oai`
 
-`sudo cp ~/openair-cn/ETC/spgw.conf /usr/local/etc/oai`
+`sudo cp openair-cn/etc/hss.conf /usr/local/etc/oai`
 
-`sudo cp ~/openair-cn/ETC/acl.conf /usr/local/etc/oai/freeDiameter`
+`sudo cp openair-cn/etc/spgw.conf /usr/local/etc/oai`
 
-`sudo cp ~/openair-cn/ETC/mme_fd.conf /usr/local/etc/oai/freeDiameter`
+`sudo cp openair-cn/etc/acl.conf /usr/local/etc/oai/freeDiameter`
 
-`sudo cp ~/openair-cn/ETC/hss_fd.conf /usr/local/etc/oai/freeDiameter`
+`sudo cp openair-cn/etc/mme_fd.conf /usr/local/etc/oai/freeDiameter`
+
+`sudo cp openair-cn/etc/hss_fd.conf /usr/local/etc/oai/freeDiameter`
 
 Configure the next files considering examples described in [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew) in section 1.2.1.2 
 
