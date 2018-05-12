@@ -163,9 +163,48 @@ Configure the next files considering examples described in [OAI_REF](https://git
 
 ***
 
-### Step 4
+### Step 4 (EPC Configuration)
 
 UE Configuration and User Registration on HSS Database using as a reference section 2 from [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew). In this section, take care  setting information in: http://localhost/phpmyadmin/
+
+*  In MME configuration file `/usr/local/etc/oai/mme.conf`: perform the following changes:
+```shell
+REALM = "openair4G.eur";
+
+    S6A :
+    {
+        S6A_CONF                   = "/usr/local/etc/oai/freeDiameter/mme_fd.conf"; # YOUR MME freeDiameter config file path
+        HSS_HOSTNAME               = "hss";                                         # THE HSS HOSTNAME
+    };
+
+GUMMEI_LIST = ( 
+        {MCC="208" ; MNC="92"; MME_GID="4" ; MME_CODE="1"; }                   # YOUR GUMMEI CONFIG HERE
+     );
+
+TAI_LIST = (
+{MCC="208" ; MNC="92";  TAC = "1"; }                              # YOUR PLMN CONFIG HERE
+);
+
+   NETWORK_INTERFACES :
+    {
+        # MME binded interface for S1-C or S1-MME  communication (S1AP), can be ethernet interface, virtual ethernet interface, we don't advise wireless interfaces
+        MME_INTERFACE_NAME_FOR_S1_MME         = "eth0";                        # YOUR NETWORK CONFIG HERE
+        MME_IPV4_ADDRESS_FOR_S1_MME           = "192.168.12.62/24";            # YOUR NETWORK CONFIG HERE
+
+        # MME binded interface for S11 communication (GTPV2-C)
+        MME_INTERFACE_NAME_FOR_S11_MME        = "lo";                          # YOUR NETWORK CONFIG HERE
+        MME_IPV4_ADDRESS_FOR_S11_MME          = "127.0.11.1/8";                # YOUR NETWORK CONFIG HERE
+        MME_PORT_FOR_S11_MME                  = 2123;                          # YOUR NETWORK CONFIG HERE
+    };
+
+S-GW :
+{
+    # S-GW binded interface for S11 communication (GTPV2-C), if none selected the ITTI message interface is used
+    SGW_IPV4_ADDRESS_FOR_S11                = "127.0.11.2/8";            # YOUR NETWORK CONFIG HERE
+
+};
+
+```
 
 ### Step 5
 
