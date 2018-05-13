@@ -341,3 +341,12 @@ oPc: PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP  # based on your own custom information
 Sometimes some issues were related in OPc information. Check OAI official information for this cases.
 
 ## eNodeB (LTE-RAN):
+### Installing custome Linux kernel Version
+* Run the next command to install the custom Linux kernel for Ubuntu 16.04 Distribution
+
+```shell
+sudo apt-get install linux-image-4.8.0-41-lowlatency linux-headers-4.8.0-41-lowlatency
+```
+
+
+kkkkkkfmanblold fernando fw3btdfr  q  maria luiza
