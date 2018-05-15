@@ -356,7 +356,7 @@ git clone https://gitlab.eurecom.fr/oai/openairinterface5g.git
 ```
 * Run Automated Build Script to install (generate binary file) for openairinterface5g. This script is located in ``
 ```shell
-cd ~/openairinterface
+cd ~/openairinterface5g
 source oaienv
 cd cmake_targets
 ./build_oai -I --eNB -x --install-system-files -w USRP       #for USRP
