@@ -388,4 +388,5 @@ mobile_network_code =  "92";
         ENB_PORT_FOR_S1U                      = 2152; # Spec 2152
     };
 ```
+where mme_ip_address is network interface's IP address of your EPC/HSS, and NETWORK_INTERFACE is your eNB related network interface information. Take care, in most of the cases the ENB_INTERFACE_NAME_FOR_S1_MME could be other name than "eth0".
 kkkkkkfmanblold fernando fw3btdfr  q  maria luiza
