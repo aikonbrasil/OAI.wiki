@@ -389,4 +389,16 @@ mobile_network_code =  "92";
     };
 ```
 where mme_ip_address is network interface's IP address of your EPC/HSS, and NETWORK_INTERFACE is your eNB related network interface information. Take care, in most of the cases the ENB_INTERFACE_NAME_FOR_S1_MME could be other name than "eth0".
+
+### Step 3: Compile and Run eNB:
+
+```shell
+cd ~/openairinterface5g
+source oaienv
+./cmake_targets/build_oai -w USRP -x -c --eNB
+cd cmake_targets/lte_build_oai/build
+sudo -E ./lte-softmodem -O $OPENAIR_DIR/targets/PROJECTS/GENERIC-LTE-EPC/CONF/enb.band7.tm1.usrpb210.conf -d
+sudo -E ./lte-softmodem -h #(to see help options)
+```
+
 kkkkkkfmanblold fernando fw3btdfr  q  maria luiza
