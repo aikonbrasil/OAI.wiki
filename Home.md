@@ -349,12 +349,12 @@ sudo apt-get install linux-image-4.8.0-41-lowlatency linux-headers-4.8.0-41-lowl
 ```
 Note: use as a reference this official information from OAI Site `https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew#1-installation-and-configuration-of-oai-enb-epc-hss`.
 
-### Step_1: Check out the Trunk
+### Step_1: Check out the Trunk and Compilation
 * run the next command to get source code
 ```shell
 git clone https://gitlab.eurecom.fr/oai/openairinterface5g.git
 ```
-* Run Automated Build Script to install (generate binary file) for openairinterface5g. This script is located in ``
+* Run Automated Build Script to install (generate binary file) for openairinterface5g.
 ```shell
 cd ~/openairinterface5g
 source oaienv
@@ -363,5 +363,29 @@ cd cmake_targets
 ./build_oai -I  --eNB -x --install-system-files -w EXMIMO    #for EXMIMO
 ./build_oai -I  --eNB -x --install-system-files -w BLADERF   #for BladeRF
 ```
+### Step_2: Configuration
+* Make sure the networking parameters are properly specified in eNB and EPC configuration files. For eNB configuration file you should get some pre-configured files. In this case we are going to use as an example the USRP B210 configuration file: `~/openairinterface5g/targets/PROJECTS/GENERIC-LTE-EPC/CONF/enb.band7.tm1.usrpb210.conf`
+```shell
+tracking_area_code  =  "1";
+mobile_country_code =  "208";
+mobile_network_code =  "92";
 
+
+////////// MME parameters:
+    mme_ip_address      = ( { ipv4       = "192.168.12.62";
+                              ipv6       = "192:168:30::17";
+                              active     = "yes";
+                              preference = "ipv4";
+                            }
+                          );
+    NETWORK_INTERFACES :
+    {
+        ENB_INTERFACE_NAME_FOR_S1_MME         = "eth0";
+        ENB_IPV4_ADDRESS_FOR_S1_MME           = "192.168.12.82/24";
+
+        ENB_INTERFACE_NAME_FOR_S1U            = "eth0";
+        ENB_IPV4_ADDRESS_FOR_S1U              = "192.168.12.82/24";
+        ENB_PORT_FOR_S1U                      = 2152; # Spec 2152
+    };
+```
 kkkkkkfmanblold fernando fw3btdfr  q  maria luiza
