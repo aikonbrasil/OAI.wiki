@@ -341,12 +341,27 @@ oPc: PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP  # based on your own custom information
 Sometimes some issues were related in OPc information. Check OAI official information for this cases.
 
 ## eNodeB (LTE-RAN):
-### Installing custome Linux kernel Version
+### Step_0: Installing custome Linux kernel Version
 * Run the next command to install the custom Linux kernel for Ubuntu 16.04 Distribution
 
 ```shell
 sudo apt-get install linux-image-4.8.0-41-lowlatency linux-headers-4.8.0-41-lowlatency
 ```
 Note: use as a reference this official information from OAI Site `https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew#1-installation-and-configuration-of-oai-enb-epc-hss`.
+
+### Step_1: Check out the Trunk
+* run the next command to get source code
+```shell
+git clone https://gitlab.eurecom.fr/oai/openairinterface5g.git
+```
+* Run Automated Build Script to install (generate binary file) for openairinterface5g. This script is located in ``
+```shell
+cd ~/openairinterface
+source oaienv
+cd cmake_targets
+./build_oai -I --eNB -x --install-system-files -w USRP       #for USRP
+./build_oai -I  --eNB -x --install-system-files -w EXMIMO    #for EXMIMO
+./build_oai -I  --eNB -x --install-system-files -w BLADERF   #for BladeRF
+```
 
 kkkkkkfmanblold fernando fw3btdfr  q  maria luiza
