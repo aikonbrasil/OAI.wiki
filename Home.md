@@ -364,7 +364,7 @@ cd cmake_targets
 ./build_oai -I  --eNB -x --install-system-files -w BLADERF   #for BladeRF
 ```
 ### Step_2: Configuration
-* Make sure the networking parameters are properly specified in eNB and EPC configuration files. For eNB configuration file you should get some pre-configured files. In this case we are going to use as an example the USRP B210 configuration file: `~/openairinterface5g/targets/PROJECTS/GENERIC-LTE-EPC/CONF/enb.band7.tm1.usrpb210.conf`
+* Make sure the networking parameters are properly specified in eNB and EPC configuration files. For eNB configuration file you should get some pre-configured files. In this case we are going to use as an example the USRP B210 configuration file that will operate in [Band 7](https://en.wikipedia.org/wiki/LTE_frequency_bands) in Transmission mode 1: `~/openairinterface5g/targets/PROJECTS/GENERIC-LTE-EPC/CONF/enb.band7.tm1.usrpb210.conf`
 ```shell
 tracking_area_code  =  "1";
 mobile_country_code =  "208";
