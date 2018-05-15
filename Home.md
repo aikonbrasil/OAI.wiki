@@ -347,6 +347,6 @@ Sometimes some issues were related in OPc information. Check OAI official inform
 ```shell
 sudo apt-get install linux-image-4.8.0-41-lowlatency linux-headers-4.8.0-41-lowlatency
 ```
-
+Note: use as a reference this official information from OAI Site `https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew#1-installation-and-configuration-of-oai-enb-epc-hss`.
 
 kkkkkkfmanblold fernando fw3btdfr  q  maria luiza
