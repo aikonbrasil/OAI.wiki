@@ -297,7 +297,7 @@ UE Configuration in HSS
 #as for example
 user: root
 password: linux #The same password provided on the installation
-```
+´´´
 
 * Open the database called `oai_db`
 ![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/3_oai_db.png "oai_db DataBase")
