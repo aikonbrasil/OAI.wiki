@@ -292,6 +292,7 @@ After EPC is connected to HSS (you should see both enter STATE_OPEN from the ter
 UE Configuration in HSS
 * UE Configuration and User Registration on HSS Database using as a reference section 2 from [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew#2-ue-configuration-and-user-registration-on-hss-database). In this section, insert setting information in: http://localhost/phpmyadmin/
 *Use Login and Password defined during phpmyadmin installation
+
 ´´´shell
 #as for example
 user: root
