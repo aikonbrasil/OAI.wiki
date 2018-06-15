@@ -293,13 +293,15 @@ UE Configuration in HSS
 * UE Configuration and User Registration on HSS Database using as a reference section 2 from [OAI_REF](https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew#2-ue-configuration-and-user-registration-on-hss-database). In this section, insert setting information in: http://localhost/phpmyadmin/
 *Use Login and Password defined during phpmyadmin installation
 
-´´´shell
-#as for example
+```shell
+# as for example
 user: root
-password: linux #The same password provided on the installation
-´´´
+password: linux 
+# The same password provided on the installation
+```
 
 * Open the database called `oai_db`
+
 ![alt text](https://github.com/aikonbrasil/OAI/blob/master/documents/images/3_oai_db.png "oai_db DataBase")
 
 * Open the table called `apn` and add the next apn information (you should insert your custom info)
